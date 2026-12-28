@@ -1,38 +1,12 @@
-### Description
+# Blog API
 
-A simple portfolio template for developer/designers built with React. 
+The API behind the blog, the ham radio log and the grow log on [mabus.ai](https://mabus.ai): a small Express service that keeps posts in SQLite. The code is in [`api/`](api/README.md).
 
-### [live preview](https://ubaimutl.github.io/react-portfolio/)
+This repository used to hold a React front end too. The site has its own code now, so the front end was removed. It is still in the Git history.
 
-[![react portfoiio](src/assets/images/react%20portfolio%20gif.gif)](https://ubaimutl.github.io/react-portfolio/)
-
-### Features
-
-- Fully Responsive
-- Multi-Page Layout
-- Contact Form With EmailJs
-- React-Bootstrap
-- Edit Content From One Place
-
-### Setup
-
-Get the code
-
-<pre>git clone https://github.com/ubaimutl/react-portfolio.git</pre>
- 
-Install required dependencies
-
-<pre>yarn install</pre>
-
-
-Start the server
-
-<pre>yarn start</pre>
-
-### More
-
-Modify pages content in  `src/content_option.js`.
-
-### Thanks
-
-If you like this portfolio template don't forget give it a ⭐ 
+```bash
+cd api
+npm ci
+npm test
+npm run dev   # port 3301
+```
